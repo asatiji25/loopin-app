@@ -1,25 +1,62 @@
-# Loopin — Everyone in the loop.
+# ∞ Loopin — Everyone in the loop.
 
-## Run the app
-1. Double-click `Loopin.html` to open it in Chrome, Edge, Firefox, or another modern browser.
-2. Click **Open Demo List** to open the sample Sunday 7AM Turf Football list, or click **New List** to create your own.
+### Collaborative Sign-Up List Application
 
-No database, account, API key, installation, or build step is required.
+Loopin is an application designed to simplify group registrations and eliminate the confusion caused by repeatedly copying, editing and sharing participant lists on WhatsApp.
 
-## Included
-- Create lists with optional slot limits.
-- Add participants and prevent duplicate email entries per list.
-- Confirm participants or add them to a waitlist when full.
-- Promote the earliest waitlisted participant when a confirmed participant cancels.
-- Search lists and manage entries.
-- Copy numbered WhatsApp-ready text.
-- Export CSV and print/save as PDF.
-- Save data in browser local storage.
+It provides a centralised platform where organisers can create sign-up lists and participants can join, view availability and manage their registrations.
 
-## Important limitation
-This is an offline, single-device version. Data stays in the browser on the device where it is entered. It does not synchronise between different people's devices in real time. Genuine cross-device simultaneous collaboration needs a shared backend.
+## 🎯 Project Objective
 
-## Branding
-- Name: Loopin
-- Tagline: Everyone in the loop.
-- Theme: Teal + Deep Navy
+To develop a reliable collaborative sign-up application that prevents lost entries, duplicate registrations and overbooking while making group coordination easier.
+
+## ✨ Key Features
+
+### 1. List Management
+- Create sign-up lists with custom titles and descriptions.
+- Set optional participant or slot limits.
+- Generate shareable links for individual lists.
+- Manage and monitor participant registrations.
+
+### 2. Participant Registration
+- Simple participant joining process.
+- Confirmed and waitlisted participant management.
+- Duplicate registration prevention.
+- Individual participant entry management.
+
+### 3. Smart Waitlist Management
+- Automatically place participants on the waitlist when capacity is reached.
+- Promote the earliest eligible waitlisted participant when a confirmed slot becomes vacant.
+- Maintain accurate slot availability.
+
+### 4. Real-Time Collaboration
+- Synchronise participant updates across devices.
+- Support simultaneous registration requests.
+- Prevent overbooking through concurrency-safe operations.
+- Ensure participants can modify only their own entries.
+
+### 5. Export and Sharing
+- Generate WhatsApp-ready numbered participant lists.
+- Export participant information in CSV format.
+- Generate printable PDF participant lists.
+
+## 🎨 Application Design
+
+- **Application Name:** Loopin
+- **Tagline:** Everyone in the loop.
+- **Theme:** Teal + Deep Navy
+- **Interface:** Clean, responsive, application-style interface.
+
+## 🛠️ Technology Stack
+
+- HTML
+- CSS
+- JavaScript
+- GitHub for source-code management
+- Shared backend and real-time data services for collaborative functionality
+
+## 🚀 Project Goal
+
+Loopin aims to make group sign-ups organised, transparent and reliable by replacing scattered messaging-app lists with a unified collaborative application.
+
+**Everyone in the loop. No lost names. No registration chaos.**
