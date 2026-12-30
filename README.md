@@ -1,9 +1,8 @@
 # Loopin — Everyone in the loop.
 
 ## Run the app
-1. Extract this ZIP.
-2. Double-click `Loopin.html` to open it in Chrome, Edge, Firefox, or another modern browser.
-3. Click **Open Demo List** to open the sample Sunday 7AM Turf Football list, or click **New List** to create your own.
+1. Double-click `Loopin.html` to open it in Chrome, Edge, Firefox, or another modern browser.
+2. Click **Open Demo List** to open the sample Sunday 7AM Turf Football list, or click **New List** to create your own.
 
 No database, account, API key, installation, or build step is required.
 
